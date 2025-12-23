@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: 'Gabarito',sans-serif;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid black;
+    padding: 10px;
+    gap: 10px;
+}
+.navbar__s1{
+
+}
+.navbar__s1__title{
+    color: rgb(147, 2, 199);
+}
+.navbar__s2{
+    padding: 10px;
+    border: solid 1px ;
+    border-radius: 30px;
+    width: 60%;
+    display: flex;
+    gap: 10px;
+}
+.navbar__s2 input{
+    border: none;
+    width: 100%;
+    font-size: 16px;
+
+}
+.navbar__s2 input:focus{
+    outline: none;
+}
+.navbar__s3{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.categories{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    
+    padding: 10px;
+    border-bottom: solid black 1px;
+    
+}
+.categories__p{
+    border-radius: 30px;
+    padding: 10px;
+     background-color: rgb(147, 2 , 199);
+}
+.sale-image img{
+    width: 100%;
+}
+.recommended{
+    padding: 10px;
+}
+.recommended__container{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.course-card{
+    width: 300px;
+}
+.course-card img{
+    width: 100%;
+}
